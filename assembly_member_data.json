@@ -25,7 +25,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/KIMYOUNGJIN",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:10"
+      "수집일시": "2026-12-01 19:37:02"
     }
   },
   {
@@ -54,7 +54,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/JUNGTAEHO",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:12"
+      "수집일시": "2026-12-01 19:37:04"
     }
   },
   {
@@ -83,7 +83,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/KIMYOUNGWHAN",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:14"
+      "수집일시": "2026-12-01 19:37:06"
     }
   },
   {
@@ -112,7 +112,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/KIMTAENYEON",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:16"
+      "수집일시": "2026-12-01 19:37:08"
     }
   },
   {
@@ -140,7 +140,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/CHOINCHEUL",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:18"
+      "수집일시": "2026-12-01 19:37:10"
     }
   },
   {
@@ -156,20 +156,20 @@
       "서홍석"
     ],
     "선임비서관": [
-      "김경구",
-      "김진겸"
+      "김진겸",
+      "김혜원"
     ],
     "비서관": [
-      "김혜원",
       "최진호",
       "김보민",
       "김가현",
+      "변지원",
       "임재완"
     ],
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/PARKMINKYU",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:20"
+      "수집일시": "2026-12-01 19:37:12"
     }
   },
   {
@@ -198,7 +198,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/AHNGYUBACK",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:22"
+      "수집일시": "2026-12-01 19:37:14"
     }
   },
   {
@@ -226,7 +226,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/AHNDOGEOL",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:24"
+      "수집일시": "2026-12-01 19:37:16"
     }
   },
   {
@@ -255,7 +255,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/OHGIHYOUNG",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:26"
+      "수집일시": "2026-12-01 19:37:18"
     }
   },
   {
@@ -282,7 +282,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/LEESOYOUNG",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:28"
+      "수집일시": "2026-12-01 19:37:20"
     }
   },
   {
@@ -311,7 +311,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/JUNGSUNGHO",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:30"
+      "수집일시": "2026-12-01 19:37:22"
     }
   },
   {
@@ -340,7 +340,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/CHUNGILYOUNG",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:32"
+      "수집일시": "2026-12-01 19:37:24"
     }
   },
   {
@@ -369,7 +369,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/JOSEOUNGLAE",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:34"
+      "수집일시": "2026-12-01 19:37:26"
     }
   },
   {
@@ -398,7 +398,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/JINSUNGJOON",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:36"
+      "수집일시": "2026-12-01 19:37:28"
     }
   },
   {
@@ -427,7 +427,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/SONGEONSEOG",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:38"
+      "수집일시": "2026-12-01 19:37:30"
     }
   },
   {
@@ -439,12 +439,12 @@
       "소속위원회": "예산결산특별위원회, 재정경제기획위원회"
     },
     "보좌관": [
-      "장상택",
-      "정세영"
+      "김선기",
+      "장상택"
     ],
     "선임비서관": [
-      "김선기",
-      "박세민"
+      "박세민",
+      "박형진"
     ],
     "비서관": [
       "김정섭",
@@ -456,7 +456,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/PARKSOOYOUNG",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:39"
+      "수집일시": "2026-12-01 19:37:32"
     }
   },
   {
@@ -485,7 +485,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/PARKDAECHUL",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:41"
+      "수집일시": "2026-12-01 19:37:33"
     }
   },
   {
@@ -514,7 +514,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/PARKSUNGHOON",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:43"
+      "수집일시": "2026-12-01 19:37:35"
     }
   },
   {
@@ -543,7 +543,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/YOOSANGBUM",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:45"
+      "수집일시": "2026-12-01 19:37:37"
     }
   },
   {
@@ -564,13 +564,12 @@
     "비서관": [
       "방나래",
       "정희돈",
-      "김원준",
-      "노하은"
+      "김원준"
     ],
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/YOONYOUNGSEOK",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:47"
+      "수집일시": "2026-12-01 19:37:39"
     }
   },
   {
@@ -599,7 +598,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/LEEINSEON",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:49"
+      "수집일시": "2026-12-01 19:37:41"
     }
   },
   {
@@ -628,7 +627,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/LIMLEEJA",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:51"
+      "수집일시": "2026-12-01 19:37:43"
     }
   },
   {
@@ -657,7 +656,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/CHOIEUNSEOK",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:52"
+      "수집일시": "2026-12-01 19:37:45"
     }
   },
   {
@@ -686,7 +685,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/CHAGYUGEUN",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:54"
+      "수집일시": "2026-12-01 19:37:47"
     }
   },
   {
@@ -715,7 +714,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/CHUNHARAM",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:56"
+      "수집일시": "2026-12-01 19:37:49"
     }
   },
   {
@@ -743,7 +742,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/CHOIKISANG",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:17:58"
+      "수집일시": "2026-12-01 19:37:51"
     }
   },
   {
@@ -773,7 +772,7 @@
     "메타데이터": {
       "url": "https://www.assembly.go.kr/members/22nd/KWONYOUNGSE",
       "status_code": 200,
-      "수집일시": "2026-11-30 12:18:00"
+      "수집일시": "2026-12-01 19:37:53"
     }
   }
 ]
